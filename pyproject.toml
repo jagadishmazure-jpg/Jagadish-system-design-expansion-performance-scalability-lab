@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jagadish-system-design-expansion-performance-scalability-lab"
+version = "0.1.0"
+description = "Performance and Scalability Lab - By Aventure Cloud"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
